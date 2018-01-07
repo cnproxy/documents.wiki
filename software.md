@@ -5,7 +5,6 @@ MacOS
 Windows
 
 [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows)
-
 ---
 Linux
 
