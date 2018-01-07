@@ -1,11 +1,8 @@
-MacOS
-
-[ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG/releases)
+#### MacOS
+  1. [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG/releases)
 ---
-Windows
-
-[shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows)
+#### Windows
+  1. [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows)
 ---
-Linux
-
-[shadowsocks-qt5](https://github.com/shadowsocks/shadowsocks-qt5/wiki)
+#### Linux
+  1. [shadowsocks-qt5](https://github.com/shadowsocks/shadowsocks-qt5/wiki)
